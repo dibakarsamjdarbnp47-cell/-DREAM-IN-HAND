@@ -1,0 +1,14 @@
+---
+deployment:
+  tasks:
+    - export APP_DEPLOY_PATH=/home/$USER/wvdh-app
+    - /bin/mkdir -p $APP_DEPLOY_PATH
+    - /bin/mkdir -p $APP_DEPLOY_PATH/database/backups
+    - /bin/mkdir -p $APP_DEPLOY_PATH/uploads/kyc
+    - /bin/mkdir -p $APP_DEPLOY_PATH/uploads/photos
+    - /bin/cp -R dist $APP_DEPLOY_PATH/
+    - /bin/cp -R dist-server $APP_DEPLOY_PATH/
+    - /bin/cp -R database/schema.sql $APP_DEPLOY_PATH/database/
+    - /bin/cp app.js package.json package-lock.json .env.example $APP_DEPLOY_PATH/ 2>/dev/null || /bin/cp app.js package.json .env.example $APP_DEPLOY_PATH/
+    - /bin/chmod 750 $APP_DEPLOY_PATH/database $APP_DEPLOY_PATH/uploads $APP_DEPLOY_PATH/uploads/kyc
+    # IMPORTANT: Never copy .git, node_modules, .env, or private SQLite/KYC files into public_html

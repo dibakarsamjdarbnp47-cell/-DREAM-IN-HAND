@@ -1,0 +1,6 @@
+{
+  "name": "WVDH Corporate & Direct Selling ERP",
+  "description": "WATCH VIDEO, DREAM IN HAND PVT. LTD. (WVDH) — Corporate Portal, Direct Selling ERP, E-Commerce, Binary Network & 18-Rank Career Matrix Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
