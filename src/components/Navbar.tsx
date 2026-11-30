@@ -28,10 +28,10 @@ export const Navbar: React.FC = () => {
           className="flex items-center gap-2.5 whitespace-nowrap shrink-0 text-left focus-visible:outline-2 focus-visible:outline-amber-400 rounded"
         >
           <img
-            src="/src/assets/images/wvdh_corporate_logo_1795950544953.jpg"
+            src="/assets/aistudio/IMG-20261127-WA0036_b9fb8d3d.jpg"
             alt="WVDH Official Logo"
             referrerPolicy="no-referrer"
-            className="w-8 h-8 rounded object-cover border border-amber-500/40 shrink-0"
+            className="w-9 h-9 rounded-full bg-white object-contain p-0.5 border border-amber-500/60 shrink-0"
           />
           <span className="font-display text-lg font-bold tracking-tight text-white">WVDH</span>
         </button>

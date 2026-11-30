@@ -8,10 +8,11 @@ const GALLERY_ITEMS = [
     caption: 'Barakhamba Road, Connaught Place, New Delhi - 110001',
   },
   {
-    src: '/src/assets/images/wvdh_corporate_logo_1795950544953.jpg',
+    src: '/assets/aistudio/IMG-20261127-WA0036_b9fb8d3d.jpg',
     title: 'Official WVDH Brand Emblem',
     category: 'Corporate Identity',
     caption: 'WATCH VIDEO, DREAM IN HAND PVT. LTD.',
+    contain: true,
   },
   {
     src: '/src/assets/images/product_executive_package_1795950545311.jpg',
@@ -58,12 +59,12 @@ export const PhotoGalleryPage: React.FC = () => {
             key={item.title}
             className="bg-white border border-slate-200 rounded-lg overflow-hidden"
           >
-            <div className="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <div className={`aspect-[4/3] overflow-hidden ${item.contain ? 'bg-white p-4' : 'bg-slate-100'}`}>
               <img
                 src={item.src}
                 alt={item.title}
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover"
+                className={`w-full h-full ${item.contain ? 'object-contain' : 'object-cover'}`}
               />
             </div>
             <div className="p-5 space-y-1.5">

@@ -46,10 +46,10 @@ export const BrochurePage: React.FC = () => {
         <div className="bg-[#0B162C] text-white p-8 sm:p-10 space-y-4">
           <div className="flex items-center gap-4">
             <img
-              src="/src/assets/images/wvdh_corporate_logo_1795950544953.jpg"
+              src="/assets/aistudio/IMG-20261127-WA0036_b9fb8d3d.jpg"
               alt="WVDH Official Emblem"
               referrerPolicy="no-referrer"
-              className="w-16 h-16 rounded-lg object-cover border border-amber-400/50"
+              className="w-16 h-16 rounded-full bg-white object-contain p-1 border border-amber-400/60 shrink-0"
             />
             <div>
               <p className="text-xs font-mono-num text-amber-300">

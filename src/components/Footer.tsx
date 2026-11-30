@@ -18,10 +18,10 @@ export const Footer: React.FC = () => {
         <div className="md:col-span-5 space-y-4">
           <div className="flex items-center gap-3">
             <img
-              src="/src/assets/images/wvdh_corporate_logo_1795950544953.jpg"
+              src="/assets/aistudio/IMG-20261127-WA0036_b9fb8d3d.jpg"
               alt="WVDH Emblem"
               referrerPolicy="no-referrer"
-              className="w-10 h-10 rounded object-cover border border-amber-500/40"
+              className="w-12 h-12 rounded-full bg-white object-contain p-0.5 border border-amber-500/60 shrink-0"
             />
             <div>
               <p className="font-display text-base font-bold text-white">
